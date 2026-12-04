@@ -3,8 +3,8 @@ import type { ProofStat, Strength } from './types';
 // Every number here is on the CV. Nothing names the Cefalo client: the post stays anonymised.
 
 export const hero = {
-  statement: 'I build SaaS products end to end, and I find out',
-  emphasis: "why they're slow",
+  statement: 'I build SaaS products end to end — and modernise',
+  emphasis: 'the legacy ones that got slow',
   intro:
     'TypeScript/React front ends over C#/.NET and Python services, on AWS. At Cefalo since 2024, I took one product from an empty repository to production, and I spend the rest of my time speeding up and modernising a long-lived .NET suite.',
 };
