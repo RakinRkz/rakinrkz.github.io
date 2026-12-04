@@ -14,8 +14,12 @@ export const skillGroups: SkillGroup[] = [
     items: ['Microservices', 'Multi-tenancy', 'Background Jobs', 'Caching', 'MQTT', 'SignalR'],
   },
   {
+    label: 'Modernisation',
+    items: ['Legacy .NET (Framework, IIS)', 'SQL Server performance tuning', 'Refactoring', 'Front-end modernisation'],
+  },
+  {
     label: 'Cloud & DevOps',
-    items: ['AWS (EC2, S3, EKS)', 'Azure', 'Docker', 'Kubernetes', 'IIS', 'Linux', 'CI/CD'],
+    items: ['AWS (EC2, EKS, Lightsail, Lambda)', 'Azure', 'Docker', 'Kubernetes', 'IIS', 'Linux', 'CI/CD'],
   },
   {
     label: 'AI & Data',
@@ -23,7 +27,7 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     label: 'Observability',
-    items: ['Logging', 'Monitoring', 'Alerting', 'Incident Response', 'SQL Performance Profiling'],
+    items: ['Logging (Serilog)', 'Monitoring', 'Alerting', 'Incident Response', 'SQL Performance Profiling'],
   },
   { label: 'Tools', items: ['Git', 'Postman', 'Jira', 'Claude Code', 'OpenCode (agentic development)'] },
 ];

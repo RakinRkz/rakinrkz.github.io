@@ -28,7 +28,7 @@ export const showcase: Record<string, Showcase> = {
     },
   },
   'minimal-auto-deployment': {
-    tagline: 'A 430-line, standard-library-only Go daemon that deploys new commits automatically under systemd.',
+    tagline: 'A 430-line, standard-library-only Go daemon that deploys new commits automatically under systemd — and runs in production.',
     diagram: {
       kind: 'deploy-loop',
       title: 'The deploy loop',

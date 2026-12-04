@@ -1,6 +1,6 @@
 ---
 title: "minimal-auto-deployment"
-summary: "Dependency-free (standard library only) deployment daemon: polls a git remote on a ticker, fast-forward pulls when the remote moves ahead, runs a deploy script, and installs/uninstalls itself as a systemd service with journald logging."
+summary: "Dependency-free (standard library only) deployment daemon: polls a git remote on a ticker, fast-forward pulls when the remote moves ahead, runs a deploy script, and installs/uninstalls itself as a systemd service with journald logging. Runs in production, deploying a live multi-tenant SaaS."
 stack: ["Go", "Linux", "systemd", "Git"]
 repo: https://github.com/RakinRkz/minimal-auto-deployment
 caseStudy: true
@@ -16,6 +16,9 @@ glance:
 I wanted a small server to redeploy itself whenever new commits landed on a branch, without standing
 up a CI/CD system for it. No webhook receiver, no runner, no pipeline YAML. Just: notice there is
 something new, pull it, run the deploy script.
+
+It has been doing exactly that ever since, in production: a live multi-tenant SaaS application
+deploys itself with it, with no one at the keyboard.
 
 That is a tooling problem, not a distributed-systems one. The interesting part is how little you
 can build while still getting something you would trust to run unattended.

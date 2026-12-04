@@ -8,6 +8,8 @@ export interface Profile {
   github: string;
   linkedin: string;
   about: string;
+  /** A second paragraph on the About page: legacy/modernisation work and strengths. */
+  aboutLegacy: string;
 }
 
 export interface Position {

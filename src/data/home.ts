@@ -6,7 +6,7 @@ export const hero = {
   statement: 'I build SaaS products end to end, and I find out',
   emphasis: "why they're slow",
   intro:
-    'TypeScript/React front ends over C#/.NET and Python services, on AWS. At Cefalo since 2024, I took one product from an empty repository to production.',
+    'TypeScript/React front ends over C#/.NET and Python services, on AWS. At Cefalo since 2024, I took one product from an empty repository to production, and I spend the rest of my time speeding up and modernising a long-lived .NET suite.',
 };
 
 export const proofStats: ProofStat[] = [
@@ -19,6 +19,12 @@ export const proofStats: ProofStat[] = [
   {
     value: '0 → prod',
     label: 'An inventory app built from an empty repository, owned end to end',
+    href: '/about/#experience',
+    linkText: 'Experience',
+  },
+  {
+    value: '~60%',
+    label: 'Faster page loads in a long-lived .NET suite, modernised in place',
     href: '/about/#experience',
     linkText: 'Experience',
   },
@@ -40,6 +46,12 @@ export const strengths: Strength[] = [
   {
     title: 'Zero to production',
     text: 'Greenfield apps owned end to end: React/Next.js on .NET, with Tesseract OCR.',
+    href: '/about/#experience',
+    linkText: 'Experience',
+  },
+  {
+    title: 'Legacy modernisation',
+    text: 'Take over an ageing .NET suite, find what is slow, and modernise it in place.',
     href: '/about/#experience',
     linkText: 'Experience',
   },
